@@ -1,0 +1,3 @@
+Onest: Copyright 2021 The Onest Project Authors (https://github.com/googlefonts/onest). SIL Open Font License 1.1, https://openfontlicense.org
+Science Gothic: Copyright 2022 The Science Gothic Project Authors (https://github.com/tphinney/science-gothic). SIL Open Font License 1.1, https://openfontlicense.org
+Files are subsets of the fonts served by Google Fonts: only weights 400-700 (Onest) and 500-800 (Science Gothic, width 50).

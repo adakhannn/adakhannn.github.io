@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="ru"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex"/><title>Kabat</title><script>(function LOST() {
+  const parts = location.pathname.split('/').filter(Boolean), [first, section, house, flat, floor] = parts, langs = ['ru', 'ky', 'en'], go = to => location.replace(to + location.search + location.hash);
+  const lang = langs.find(l => document.cookie.includes(`lang=${l}`)) ?? navigator.languages.map(l => l.slice(0, 2)).find(l => l === 'ky' || l === 'ru') ?? 'ru';
+  if (!first) go(`/${lang}`);
+  else if (['zhk', 'zastroyshchikam', 'politika-dannyh'].includes(first)) go(`/${lang}/${parts.join('/')}`);
+  else if (langs.includes(first) && section === 'zhk' && !house) location.replace(`/${first}#doma`);
+  else if (langs.includes(first) && /^\d{1,2}$/.test(floor)) location.replace(`/${first}/zhk/${house}/${flat}?etazh=${floor}`);
+  else if (langs.includes(first) && location.pathname.endsWith('/')) go(`/${parts.join('/')}`);
+})()</script></head><body><p><a href="/ru">Русский</a> <a href="/ky" lang="ky">Кыргызча</a> <a href="/en" lang="en">English</a></p></body></html>

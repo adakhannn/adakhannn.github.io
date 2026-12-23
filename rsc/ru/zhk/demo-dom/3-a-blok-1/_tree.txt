@@ -1,0 +1,12 @@
+:HL["/_next/static/chunks/2cyu69ln4s3ws.css","style"]
+:HL["/_next/static/chunks/0-dj1ew8cv8n6.css","style"]
+:HL["/fonts/onest-cyrillic.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/onest-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/science-gothic-cyrillic.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/science-gothic-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:[["children",{"s":"__PAGE__","h":114850}]]
+4:[["children",{"s":{"n":"layout","t":"d","k":null,"s":[]},"h":114786,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":null,"s":[]},"h":114790,"c":"$Q4"}]]
+2:[["children",{"s":"zhk","h":114762,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":null,"s":["api","cabinet","dev-viewer","files","manifest","pokaz","styles"]},"h":114750,"c":"$Q2"}]]
+0:{"b":"7ewc1nCbaV2TatMHSlQwM","t":{"t":{"s":"","h":114778,"c":"$Q1"}}}
